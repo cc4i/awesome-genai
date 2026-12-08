@@ -107,6 +107,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Sandboxed software engineering agent platform executing bash, editor, and browser actions end-to-end.
 - [Aider](https://github.com/Aider-AI/aider) `[TUI]` - Terminal pair programmer using tree-sitter repository maps and clean per-change git commits.
 - [Cline](https://github.com/cline/cline) - Autonomous IDE coding agent with step-by-step approval gates, headless browser inspection, and MCP support.
+- [Orkas](https://github.com/Orkas-AI/Orkas) `[Local]` - MIT-licensed desktop workspace that can run installed coding agents such as Claude Code and Codex in parallel and collect their results in one conversation.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research-grade agent-computer interface (ACI) turning language models into autonomous GitHub issue solvers.
 - [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) `[TUI]` - Deterministic Kubernetes cluster analyzer paired with LLM summarization for triaging pod and networking failures.
 
