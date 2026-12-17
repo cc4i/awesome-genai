@@ -75,6 +75,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - Open JSON-RPC standard decoupling LLM hosts from external tools, resources, and prompt templates.
 - [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/A2A) - Open interoperability protocol enabling capability discovery and asynchronous task handoffs across independent agents.
 - [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox) - Connection-pooled MCP server exposing governed SQL and vector tools for Postgres, AlloyDB, and BigQuery.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth 6-tool clinical and nutrition MCP server (`https://healthvietnam.com/mcp`), 5 `SKILL.md` agent skills, multilingual medical knowledge graph, and 16 core WHO Asia-Pacific calculators across 15 languages (educational, non-diagnostic, CC BY 4.0).
 - [Browser Use](https://github.com/browser-use/browser-use) - Playwright-backed agent library translating DOM trees and screenshots into reliable browser actions.
 - [E2B](https://github.com/e2b-dev/e2b) - Isolated microVM cloud sandboxes designed for running untrusted AI-generated code and terminal sessions safely.
 
