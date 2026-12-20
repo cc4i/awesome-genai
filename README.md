@@ -59,6 +59,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [OpenAI Platform](https://platform.openai.com/docs) - API platform for GPT reasoning models, Realtime audio streaming, Responses API, and structured outputs.
 - [Amazon Bedrock](https://aws.amazon.com/bedrock/) - Managed AWS service offering unified API access to models from Anthropic, Meta, Mistral, and Amazon Nova.
 - [OpenRouter](https://openrouter.ai/) - Unified multi-provider inference gateway exposing hundreds of proprietary and open-weight models behind one API schema.
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router with no registration, uncensored models and abliterated routes, prepaid inference and free MCP discovery.
 
 </details>
 
