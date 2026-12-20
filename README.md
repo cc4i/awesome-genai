@@ -89,6 +89,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [Qdrant](https://github.com/qdrant/qdrant) - Rust-based vector search engine combining HNSW indexing, payload filtering, and binary quantization.
 - [pgvector](https://github.com/pgvector/pgvector) - Open-source vector similarity extension allowing transactional SQL joins alongside embeddings in Postgres and AlloyDB.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Web-crawling and dynamic JS rendering API outputting LLM-ready Markdown and structured extractions.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 🧪 Evaluation, Observability & Guardrails
 
