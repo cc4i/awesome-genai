@@ -143,6 +143,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [SGLang](https://github.com/sgl-project/sglang) - Fast inference runtime combining RadixAttention prefix caching with zero-overhead constrained JSON decoding.
 - [Ollama](https://github.com/ollama/ollama) `[Local]` - Single-binary local model runner with OpenAI-compatible APIs, tool calling, and quantized model manifests.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source LLM proxy translating OpenAI-format requests across 100+ providers with virtual keys, budgets, and fallbacks.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) with a React console, exposing OpenAI- and Anthropic-compatible endpoints with key-pool failover, rate limits, and prepaid usage billing.
 - [GKE Inference Gateway](https://gateway-api-inference-extension.sigs.k8s.io/) - Kubernetes Gateway API extension implementing prefix-cache-aware load balancing, priority queuing, and LoRA routing.
 
 ## 📡 Signals, Benchmarks & Must-Read Papers
