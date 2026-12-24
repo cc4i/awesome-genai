@@ -77,6 +77,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 - [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox) - Connection-pooled MCP server exposing governed SQL and vector tools for Postgres, AlloyDB, and BigQuery.
 - [Browser Use](https://github.com/browser-use/browser-use) - Playwright-backed agent library translating DOM trees and screenshots into reliable browser actions.
 - [E2B](https://github.com/e2b-dev/e2b) - Isolated microVM cloud sandboxes designed for running untrusted AI-generated code and terminal sessions safely.
+- [MartLLM Claude plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - Claude Code plugin that prices a model call across competing sellers and quotes it before the request runs.
 
 ## 🧠 Memory, RAG & Context Engineering
 
