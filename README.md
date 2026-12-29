@@ -92,6 +92,7 @@ Notable open-weight families and multimodal releases selected for architectural 
 
 ## 🧪 Evaluation, Observability & Guardrails
 
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) `[Local]` - Compare ordered observations across n8n mission manifests using a local fixture.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) `[Local]` - CLI and CI test runner for regression-testing prompts, comparing models side-by-side, and automated red-teaming.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for nested trace debugging, prompt versioning, and dataset scoring.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) `[Local]` - OpenTelemetry-native trace inspector and RAG/agent evaluator running locally in a single container or notebook.
